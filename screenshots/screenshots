@@ -1,0 +1,19 @@
+## Homepage 
+
+[chatbot title and chat interface](<Screenshot 2026-12-13 153436-1.png>)
+
+## Factual question
+
+[Ask a question available in your dataset.](<Screenshot 2026-12-13 154503.png>)
+
+## Paraphrased question
+
+[Ask the same question using different wording.](<Screenshot 2026-12-13 154743.png>)
+
+## Unsupported question
+
+[Show the required fallback response.](<Screenshot 2026-12-13 155002.png>)
+
+## Retrieved sources
+
+[Data](<Screenshot 2026-12-13 155214.png>)
